@@ -29,11 +29,10 @@ The guide covers install, enabling the Accessibility service, times and details,
 
 ## Quick start
 
-1. Uninstall any older CampusAuto (v1.5 uses a new signing key).
-2. Install `CampusAuto-1.5.apk`. Keep Play Protect on; if it warns, tap **More details → Install anyway**.
-3. Open the app, tap **Step 1 · Enable Accessibility Service**, and turn on **CampusAuto Check-In Service**.
-4. Set your times and details, switch on **Enable Daily Auto Schedule**, then tap **Step 2 · Save & Schedule Alarms**.
-5. Run **Test Check-In Now** once and check **Recent Log**.
+1. Install `CampusAuto-1.5.apk`. Keep Play Protect on; if it warns, tap **More details → Install anyway**.
+2. Open the app, tap **Step 1 · Enable Accessibility Service**, and turn on **CampusAuto Check-In Service**.
+3. Set your times and details, switch on **Enable Daily Auto Schedule**, then tap **Step 2 · Save & Schedule Alarms**.
+4. Run **Test Check-In Now** once and check **Recent Log**.
 
 ## What's new in 1.5
 
