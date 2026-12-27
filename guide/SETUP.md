@@ -4,6 +4,8 @@ CampusAuto is an Android helper for **Campus.life**. At the times you choose, it
 
 Latest APK: [CampusAuto-1.5.apk](https://github.com/Mixo656/campusauto/releases/download/v1.5/CampusAuto-1.5.apk)
 
+Video walkthrough: [CampusAuto 1.5 demo (2 min 29 s, with sound)](https://github.com/Mixo656/campusauto/releases/download/v1.5/CampusAuto-1.5-demo.mp4)
+
 > **Good to know:** v1.5 is tested on a realme RMX3241 (Android 14). It installs and opens correctly.
 >
 > v1.5 is signed with a **new key**. If CampusAuto 1.4 or older is on the phone, uninstall it first. You will need to turn the service on again and re-enter your details.
@@ -105,6 +107,7 @@ If the test fails:
 | Problem | Fix |
 |---|---|
 | *"App not installed"* or *"signatures do not match"* | Uninstall the old CampusAuto, then install v1.5 again. |
+| **CampusAuto Check-In Service** is greyed out or shows *"Restricted setting"* | Android blocks Accessibility for apps installed outside the Play Store until you allow it. Open **Settings → Apps → CampusAuto → three-dot menu (top right) → Allow restricted settings**, then turn the service on again. |
 | Status still says **OFF** | Open Accessibility settings and turn on **CampusAuto Check-In Service**. |
 | Nothing happens at the scheduled time | Allow **Alarms & reminders**, set battery to **Unrestricted**, keep the phone unlocked, and check **Recent Log**. |
 | Play Protect warns about the APK | Tap **More details → Install anyway**. Keep Play Protect on. This is normal for apps installed outside the Play Store. |
